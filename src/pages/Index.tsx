@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Icon from "@/components/ui/icon";
 
 export default function Index() {
@@ -70,6 +72,103 @@ export default function Index() {
     "https://cdn.poehali.dev/projects/96ce5976-763d-40ff-870d-6be366721377/files/ec101cbd-2ab9-47c5-b2b0-44c1a04ca976.jpg"
   ];
 
+  const installationServices = [
+    {
+      icon: "Square",
+      title: "Установка ПВХ окон",
+      description: "Профессиональный монтаж окон любой сложности с гарантией",
+      price: "от 3500 ₽"
+    },
+    {
+      icon: "DoorClosed",
+      title: "Установка ПВХ дверей",
+      description: "Монтаж входных и межкомнатных дверей из ПВХ",
+      price: "от 4500 ₽"
+    },
+    {
+      icon: "Columns",
+      title: "ПВХ перегородки",
+      description: "Изготовление и установка пластиковых перегородок",
+      price: "от 5000 ₽"
+    }
+  ];
+
+  const faqItems = [
+    {
+      question: "Как быстро вы можете приехать?",
+      answer: "Мы можем приехать в день обращения или на следующий день в удобное для вас время. Срочные выезды — в течение 2-3 часов."
+    },
+    {
+      question: "Даёте ли вы гарантию на работы?",
+      answer: "Да, на все виды работ предоставляется официальная гарантия от 6 месяцев до 2 лет в зависимости от вида услуги."
+    },
+    {
+      question: "Нужно ли что-то готовить перед приездом мастера?",
+      answer: "Достаточно обеспечить свободный доступ к окнам или дверям. Все необходимые материалы и инструменты привезёт мастер."
+    },
+    {
+      question: "Можно ли отремонтировать окна зимой?",
+      answer: "Да, большинство работ выполняются круглогодично. Исключение — замена стеклопакетов в морозы ниже -15°C."
+    },
+    {
+      question: "Как происходит оплата?",
+      answer: "Оплата производится после выполнения работ. Принимаем наличные и безналичный расчёт."
+    },
+    {
+      question: "Выезд мастера платный?",
+      answer: "Выезд мастера и диагностика бесплатны при заказе работ. Если работы не заказываете — 500 рублей."
+    }
+  ];
+
+  const videoReviews = [
+    { id: 1, title: "Отзыв о замене уплотнителя", thumbnail: "https://cdn.poehali.dev/projects/96ce5976-763d-40ff-870d-6be366721377/files/04f81f73-7858-4898-9ee0-98d01a983ea2.jpg" },
+    { id: 2, title: "Ремонт окон в квартире", thumbnail: "https://cdn.poehali.dev/projects/96ce5976-763d-40ff-870d-6be366721377/files/1fbe81a6-d664-4edd-b70d-1ec3dc5b7176.jpg" },
+    { id: 3, title: "Установка жалюзи", thumbnail: "https://cdn.poehali.dev/projects/96ce5976-763d-40ff-870d-6be366721377/files/ec101cbd-2ab9-47c5-b2b0-44c1a04ca976.jpg" }
+  ];
+
+  const windowProblems = [
+    {
+      id: "geometry",
+      title: "Изменение геометрии",
+      icon: "Triangle",
+      description: "Створка провисла или деформировалась",
+      causes: ["Износ петель", "Усадка здания", "Неправильный монтаж"],
+      solution: "Регулировка петель, замена фурнитуры, исправление геометрии створки"
+    },
+    {
+      id: "pressure",
+      title: "Плохой прижим",
+      icon: "Grip",
+      description: "Окно неплотно прилегает к раме",
+      causes: ["Износ уплотнителя", "Неправильная регулировка", "Деформация створки"],
+      solution: "Замена уплотнителя, регулировка прижима, настройка фурнитуры"
+    },
+    {
+      id: "seal",
+      title: "Нарушение герметичности",
+      icon: "Wind",
+      description: "Продувание, холод, конденсат",
+      causes: ["Старый уплотнитель", "Трещины в герметике", "Неплотное прилегание"],
+      solution: "Замена уплотнителя, нанесение герметика, регулировка створки"
+    },
+    {
+      id: "opening",
+      title: "Сложность открытия/закрытия",
+      icon: "DoorOpen",
+      description: "Ручка туго ходит, окно заклинивает",
+      causes: ["Загрязнение фурнитуры", "Отсутствие смазки", "Деформация"],
+      solution: "Смазка фурнитуры, регулировка механизма, замена запорных элементов"
+    },
+    {
+      id: "draft",
+      title: "Продувание",
+      icon: "Waves",
+      description: "Холодный воздух проникает через окно",
+      causes: ["Износ уплотнителя", "Неправильная регулировка", "Щели в откосах"],
+      solution: "Замена уплотнителя, регулировка прижима лето/зима, герметизация стыков"
+    }
+  ];
+
   return (
     <div className="min-h-screen">
       <header className="bg-secondary text-white py-4 px-6 sticky top-0 z-50 shadow-lg">
@@ -81,8 +180,8 @@ export default function Index() {
           <nav className="hidden md:flex gap-6">
             <a href="#services" className="hover:text-primary transition">Услуги</a>
             <a href="#prices" className="hover:text-primary transition">Цены</a>
-            <a href="#gallery" className="hover:text-primary transition">Работы</a>
-            <a href="#about" className="hover:text-primary transition">О нас</a>
+            <a href="#problems" className="hover:text-primary transition">Проблемы</a>
+            <a href="#faq" className="hover:text-primary transition">Вопросы</a>
             <a href="#contact" className="hover:text-primary transition">Контакты</a>
           </nav>
           <div className="flex items-center gap-3">
@@ -155,7 +254,33 @@ export default function Index() {
         </div>
       </section>
 
-      <section id="prices" className="py-16 md:py-20">
+      <section id="installation" className="py-16 md:py-20">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Установка ПВХ конструкций</h2>
+            <p className="text-gray-600 text-lg">Монтаж окон, дверей и перегородок под ключ</p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {installationServices.map((service, idx) => (
+              <Card key={idx} className="text-center hover:shadow-xl transition-shadow">
+                <CardHeader>
+                  <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Icon name={service.icon} className="text-primary" size={32} />
+                  </div>
+                  <CardTitle className="text-2xl mb-2">{service.title}</CardTitle>
+                  <CardDescription className="text-base">{service.description}</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <div className="text-3xl font-bold text-primary mb-4">{service.price}</div>
+                  <Button className="w-full bg-primary hover:bg-red-700">Заказать расчёт</Button>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="prices" className="py-16 md:py-20 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Фиксированные цены</h2>
@@ -211,7 +336,78 @@ export default function Index() {
         </div>
       </section>
 
-      <section id="gallery" className="py-16 md:py-20 bg-gray-50">
+      <section id="problems" className="py-16 md:py-20 bg-gray-50">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Основные проблемы с ПВХ окнами</h2>
+            <p className="text-gray-600 text-lg">Решим любую проблему профессионально и быстро</p>
+          </div>
+          <div className="max-w-5xl mx-auto">
+            <Tabs defaultValue="geometry" className="w-full">
+              <TabsList className="grid grid-cols-2 md:grid-cols-5 w-full h-auto gap-2 bg-transparent">
+                {windowProblems.map((problem) => (
+                  <TabsTrigger 
+                    key={problem.id} 
+                    value={problem.id}
+                    className="data-[state=active]:bg-primary data-[state=active]:text-white border border-gray-300 py-3 px-2 text-sm"
+                  >
+                    <div className="flex flex-col items-center gap-2">
+                      <Icon name={problem.icon} size={20} />
+                      <span className="hidden md:inline">{problem.title}</span>
+                      <span className="md:hidden text-xs">{problem.title.split(' ')[0]}</span>
+                    </div>
+                  </TabsTrigger>
+                ))}
+              </TabsList>
+              {windowProblems.map((problem) => (
+                <TabsContent key={problem.id} value={problem.id} className="mt-8">
+                  <Card>
+                    <CardHeader>
+                      <div className="flex items-center gap-4 mb-4">
+                        <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                          <Icon name={problem.icon} className="text-primary" size={32} />
+                        </div>
+                        <div>
+                          <CardTitle className="text-2xl">{problem.title}</CardTitle>
+                          <CardDescription className="text-base mt-1">{problem.description}</CardDescription>
+                        </div>
+                      </div>
+                    </CardHeader>
+                    <CardContent className="space-y-6">
+                      <div>
+                        <h4 className="font-bold text-lg mb-3 flex items-center gap-2">
+                          <Icon name="AlertCircle" className="text-primary" size={20} />
+                          Основные причины:
+                        </h4>
+                        <ul className="space-y-2">
+                          {problem.causes.map((cause, idx) => (
+                            <li key={idx} className="flex items-start gap-2 text-gray-700">
+                              <Icon name="ChevronRight" className="text-primary mt-1 flex-shrink-0" size={16} />
+                              {cause}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-lg mb-3 flex items-center gap-2">
+                          <Icon name="Wrench" className="text-primary" size={20} />
+                          Решение:
+                        </h4>
+                        <p className="text-gray-700 bg-primary/5 p-4 rounded-lg">{problem.solution}</p>
+                      </div>
+                      <Button className="w-full bg-primary hover:bg-red-700 text-white font-semibold">
+                        Вызвать мастера
+                      </Button>
+                    </CardContent>
+                  </Card>
+                </TabsContent>
+              ))}
+            </Tabs>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" className="py-16 md:py-20">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Наши работы</h2>
@@ -234,7 +430,60 @@ export default function Index() {
         </div>
       </section>
 
-      <section id="about" className="py-16 md:py-20">
+      <section id="reviews" className="py-16 md:py-20 bg-gray-50">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Видео-отзывы клиентов</h2>
+            <p className="text-gray-600 text-lg">Реальные отзывы о нашей работе</p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {videoReviews.map((video) => (
+              <Card key={video.id} className="overflow-hidden group cursor-pointer hover:shadow-xl transition-shadow">
+                <div className="relative aspect-video overflow-hidden bg-gray-900">
+                  <img 
+                    src={video.thumbnail} 
+                    alt={video.title}
+                    className="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                      <Icon name="Play" className="text-white ml-1" size={28} />
+                    </div>
+                  </div>
+                </div>
+                <CardContent className="pt-4">
+                  <h3 className="font-semibold text-lg">{video.title}</h3>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" className="py-16 md:py-20">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Частые вопросы</h2>
+            <p className="text-gray-600 text-lg">Ответы на популярные вопросы о наших услугах</p>
+          </div>
+          <div className="max-w-3xl mx-auto">
+            <Accordion type="single" collapsible className="w-full">
+              {faqItems.map((item, idx) => (
+                <AccordionItem key={idx} value={`item-${idx}`}>
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:text-primary">
+                    {item.question}
+                  </AccordionTrigger>
+                  <AccordionContent className="text-gray-700 text-base leading-relaxed">
+                    {item.answer}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="py-16 md:py-20 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
