@@ -20,7 +20,7 @@ export default function HeroSection() {
             Без скрытых доплат. Цена известна до начала работ.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Button size="lg" className="bg-primary hover:bg-red-700 text-white font-semibold text-lg px-8 py-6">
+            <Button size="lg" className="bg-primary hover:bg-orange-700 text-white font-semibold text-lg px-8 py-6">
               Вызвать мастера
             </Button>
             <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-secondary font-semibold text-lg px-8 py-6">

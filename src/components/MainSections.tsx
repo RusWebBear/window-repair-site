@@ -197,7 +197,7 @@ export default function MainSections() {
                   <CardDescription className="text-base">{service.description}</CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <Button className="w-full bg-primary hover:bg-red-700">Подробнее</Button>
+                  <Button className="w-full bg-primary hover:bg-orange-700">Подробнее</Button>
                 </CardContent>
               </Card>
             ))}
@@ -223,7 +223,7 @@ export default function MainSections() {
                 </CardHeader>
                 <CardContent>
                   <div className="text-3xl font-bold text-primary mb-4">{service.price}</div>
-                  <Button className="w-full bg-primary hover:bg-red-700">Заказать расчёт</Button>
+                  <Button className="w-full bg-primary hover:bg-orange-700">Заказать расчёт</Button>
                 </CardContent>
               </Card>
             ))}
@@ -263,7 +263,7 @@ export default function MainSections() {
               </CardContent>
             </Card>
             <div className="mt-8 text-center">
-              <Button size="lg" className="bg-primary hover:bg-red-700 text-white font-semibold px-8">
+              <Button size="lg" className="bg-primary hover:bg-orange-700 text-white font-semibold px-8">
                 Заказать расчёт
               </Button>
             </div>
@@ -271,7 +271,7 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section className="py-16 md:py-20 bg-gradient-to-r from-primary to-red-700 text-white">
+      <section className="py-16 md:py-20 bg-gradient-to-r from-primary to-orange-700 text-white">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-4 gap-8">
             {advantages.map((adv, idx) => (
@@ -346,7 +346,7 @@ export default function MainSections() {
                         </h4>
                         <p className="text-gray-700 bg-primary/5 p-4 rounded-lg">{problem.solution}</p>
                       </div>
-                      <Button className="w-full bg-primary hover:bg-red-700 text-white font-semibold">
+                      <Button className="w-full bg-primary hover:bg-orange-700 text-white font-semibold">
                         Вызвать мастера
                       </Button>
                     </CardContent>
@@ -499,7 +499,7 @@ export default function MainSections() {
                   <div>
                     <Textarea placeholder="Опишите вашу проблему или вопрос" rows={4} />
                   </div>
-                  <Button className="w-full bg-primary hover:bg-red-700 text-white font-semibold">
+                  <Button className="w-full bg-primary hover:bg-orange-700 text-white font-semibold">
                     Отправить заявку
                   </Button>
                 </form>
