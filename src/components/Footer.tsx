@@ -2,9 +2,9 @@ import Icon from "@/components/ui/icon";
 
 export default function Footer() {
   return (
-    <footer className="bg-secondary text-white py-12">
-      <div className="container mx-auto px-6">
-        <div className="grid md:grid-cols-4 gap-8">
+    <footer className="bg-secondary text-white py-8 md:py-12">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
               <Icon name="Home" className="text-primary" size={28} />
@@ -50,7 +50,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+        <div className="border-t border-gray-700 mt-6 md:mt-8 pt-6 md:pt-8 text-center text-gray-300 text-sm md:text-base">
           <p>&copy; 2026 ОкнаСервис. Все права защищены.</p>
         </div>
       </div>

@@ -171,13 +171,13 @@ export default function MainSections() {
 
   return (
     <>
-      <section id="services" className="py-16 md:py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Наши услуги</h2>
-            <p className="text-gray-600 text-lg">Профессиональное обслуживание окон, дверей и жалюзи</p>
+      <section id="services" className="py-12 md:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Наши услуги</h2>
+            <p className="text-gray-600 text-base md:text-lg">Профессиональное обслуживание окон, дверей и жалюзи</p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {services.map((service, idx) => (
               <Card key={idx} className="hover:shadow-xl transition-shadow overflow-hidden group">
                 <div className="relative h-48 overflow-hidden">
@@ -205,13 +205,13 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="installation" className="py-16 md:py-20">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Установка ПВХ конструкций</h2>
-            <p className="text-gray-600 text-lg">Монтаж окон, дверей и перегородок под ключ</p>
+      <section id="installation" className="py-12 md:py-16 lg:py-20">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Установка ПВХ конструкций</h2>
+            <p className="text-gray-600 text-base md:text-lg">Монтаж окон, дверей и перегородок под ключ</p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
             {installationServices.map((service, idx) => (
               <Card key={idx} className="text-center hover:shadow-xl transition-shadow">
                 <CardHeader>
@@ -231,17 +231,17 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="prices" className="py-16 md:py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Фиксированные цены</h2>
-            <p className="text-gray-600 text-lg">Прозрачное ценообразование. Никаких скрытых платежей</p>
+      <section id="prices" className="py-12 md:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Фиксированные цены</h2>
+            <p className="text-gray-600 text-base md:text-lg">Прозрачное ценообразование. Никаких скрытых платежей</p>
           </div>
           <div className="max-w-4xl mx-auto">
             <Card>
               <CardContent className="p-0">
                 <div className="overflow-x-auto">
-                  <table className="w-full">
+                  <table className="w-full min-w-[500px]">
                     <thead>
                       <tr className="bg-secondary text-white">
                         <th className="text-left py-4 px-6 font-semibold">Услуга</th>
@@ -262,8 +262,8 @@ export default function MainSections() {
                 </div>
               </CardContent>
             </Card>
-            <div className="mt-8 text-center">
-              <Button size="lg" className="bg-primary hover:bg-orange-700 text-white font-semibold px-8">
+            <div className="mt-6 md:mt-8 text-center">
+              <Button size="lg" className="bg-primary hover:bg-orange-700 text-white font-semibold px-6 md:px-8 w-full sm:w-auto">
                 Заказать расчёт
               </Button>
             </div>
@@ -271,9 +271,9 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section className="py-16 md:py-20 bg-gradient-to-r from-primary to-orange-700 text-white">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-4 gap-8">
+      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-r from-primary to-orange-700 text-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
             {advantages.map((adv, idx) => (
               <div key={idx} className="text-center">
                 <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -287,11 +287,11 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="problems" className="py-16 md:py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Основные проблемы с ПВХ окнами</h2>
-            <p className="text-gray-600 text-lg">Решим любую проблему профессионально и быстро</p>
+      <section id="problems" className="py-12 md:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Основные проблемы с ПВХ окнами</h2>
+            <p className="text-gray-600 text-base md:text-lg">Решим любую проблему профессионально и быстро</p>
           </div>
           <div className="max-w-5xl mx-auto">
             <Tabs defaultValue="geometry" className="w-full">
@@ -358,13 +358,13 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="gallery" className="py-16 md:py-20">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Наши работы</h2>
-            <p className="text-gray-600 text-lg">Примеры выполненных проектов</p>
+      <section id="gallery" className="py-12 md:py-16 lg:py-20">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Наши работы</h2>
+            <p className="text-gray-600 text-base md:text-lg">Примеры выполненных проектов</p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
             {gallery.map((img, idx) => (
               <div key={idx} className="relative aspect-square overflow-hidden rounded-lg group cursor-pointer">
                 <img 
@@ -381,13 +381,13 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="reviews" className="py-16 md:py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Видео-отзывы клиентов</h2>
-            <p className="text-gray-600 text-lg">Реальные отзывы о нашей работе</p>
+      <section id="reviews" className="py-12 md:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Видео-отзывы клиентов</h2>
+            <p className="text-gray-600 text-base md:text-lg">Реальные отзывы о нашей работе</p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
             {videoReviews.map((video) => (
               <Card key={video.id} className="overflow-hidden group cursor-pointer hover:shadow-xl transition-shadow">
                 <div className="relative aspect-video overflow-hidden bg-gray-900">
@@ -411,11 +411,11 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="faq" className="py-16 md:py-20">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Частые вопросы</h2>
-            <p className="text-gray-600 text-lg">Ответы на популярные вопросы о наших услугах</p>
+      <section id="faq" className="py-12 md:py-16 lg:py-20">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Частые вопросы</h2>
+            <p className="text-gray-600 text-base md:text-lg">Ответы на популярные вопросы о наших услугах</p>
           </div>
           <div className="max-w-3xl mx-auto">
             <Accordion type="single" collapsible className="w-full">
@@ -434,16 +434,16 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="about" className="py-16 md:py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+      <section id="about" className="py-12 md:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">О компании</h2>
-              <p className="text-gray-700 mb-4 text-lg leading-relaxed">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6">О компании</h2>
+              <p className="text-gray-700 mb-3 md:mb-4 text-base md:text-lg leading-relaxed">
                 Мы специализируемся на профессиональном ремонте и обслуживании окон и дверей ПВХ. 
                 Наша команда имеет более 10 лет опыта в этой сфере.
               </p>
-              <p className="text-gray-700 mb-6 text-lg leading-relaxed">
+              <p className="text-gray-700 mb-4 md:mb-6 text-base md:text-lg leading-relaxed">
                 Мы гордимся нашей прозрачной ценовой политикой — все цены фиксированы и известны 
                 заранее. Никаких неприятных сюрпризов и скрытых доплат.
               </p>
@@ -477,13 +477,13 @@ export default function MainSections() {
         </div>
       </section>
 
-      <section id="contact" className="py-16 md:py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Свяжитесь с нами</h2>
-            <p className="text-gray-600 text-lg">Оставьте заявку и мы свяжемся с вами в ближайшее время</p>
+      <section id="contact" className="py-12 md:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4">Свяжитесь с нами</h2>
+            <p className="text-gray-600 text-base md:text-lg">Оставьте заявку и мы свяжемся с вами в ближайшее время</p>
           </div>
-          <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
             <Card>
               <CardHeader>
                 <CardTitle>Форма обратной связи</CardTitle>
@@ -505,7 +505,7 @@ export default function MainSections() {
                 </form>
               </CardContent>
             </Card>
-            <div className="space-y-6">
+            <div className="space-y-4 md:space-y-6">
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start gap-4">
